@@ -385,15 +385,14 @@ export const PLATFORMS = [
 export type TemplateStep = { label: string; type: string };
 export const TEMPLATES: { id: string; name: string; steps: TemplateStep[] }[] = [
   {
-    id: 'persona-matrix',
-    name: 'Persona matrix',
+    id: 'positioning',
+    name: 'Positioning statement',
     steps: [
-      { label: 'First-time buyer', type: 'audience' },
-      { label: 'Repeat buyer', type: 'audience' },
-      { label: 'Gift buyer', type: 'audience' },
-      { label: 'Researcher', type: 'audience' },
-      { label: 'Decision maker', type: 'audience' },
-      { label: 'Advocate', type: 'audience' }
+      { label: 'For whom?', type: 'segment' },
+      { label: 'What need?', type: 'segment' },
+      { label: 'Our product is…', type: 'segment' },
+      { label: 'Key benefit', type: 'segment' },
+      { label: 'Unlike alternatives…', type: 'segment' }
     ],
   },
   {

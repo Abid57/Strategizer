@@ -2,11 +2,11 @@
 
 A free visual canvas for marketing brainstorming. Plan campaigns, funnels, A/B tests and content on one board.
 
-## Persona matrix
+## Positioning statement
 
-Compare six customer profiles in two rows of three.
+Turn five prompts into one clear value proposition.
 
-**Try it** — Open the local [index.html](index.html). Create a campaign and double-click **Persona matrix** under Templates. Fit the view and edit the card titles.
+**Try it** — Open the local [index.html](index.html). Create a campaign and double-click **Positioning statement** under Templates. Fit the view and edit the card titles.
 
 ![Strategizer canvas with a sample campaign](screenshot.png)
 
