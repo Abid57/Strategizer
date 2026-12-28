@@ -1,0 +1,41 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  height: 100%;
+}
+
+body {
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  color: var(--text, #1e293b);
+  background: var(--page, #f6f7fb);
+  font-size: 13px;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid #0a84ff;
+  outline-offset: 2px;
+}
+
+input,
+select,
+textarea {
+  background: var(--input, #fff);
+  color: var(--text, #1e293b);
+  border-color: var(--border);
+}
+
+button {
+  color: var(--text, #1e293b);
+}

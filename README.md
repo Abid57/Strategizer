@@ -2,7 +2,11 @@
 
 A free visual canvas for marketing brainstorming. Plan campaigns, funnels, A/B tests and content on one board.
 
-**[Open the app](https://ahsannazram25-coder.github.io/strategizer/)** (no account needed)
+## Persona matrix
+
+Compare six customer profiles in two rows of three.
+
+**Try it** — Open the local [index.html](index.html). Create a campaign and double-click **Persona matrix** under Templates. Fit the view and edit the card titles.
 
 ![Strategizer canvas with a sample campaign](screenshot.png)
 
@@ -29,14 +33,13 @@ The app also gets currency rates from open.er-api.com. When you add a link, it a
 Needs a recent version of Node.js.
 
 ```
-cd source
 npm install
 npm run dev
 ```
 
 `npm run build` makes a single `index.html` in `source/dist`.
 
-For Drive sync on your own domain, create a Google OAuth client ID and set it as `DEFAULT_CID` in `source/src/drive.ts`.
+For Drive sync on your own domain, create a Google OAuth client ID and set it as `DEFAULT_CID` in `drive.ts`.
 
 ## Contributing
 

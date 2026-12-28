@@ -1,0 +1,37 @@
+{
+  "name": "strategizer",
+  "private": true,
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "ahsannazram25-coder",
+  "homepage": "https://ahsannazram25-coder.github.io/strategizer/",
+  "description": "Visual canvas for planning marketing campaigns",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "oxlint",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@date-fns/tz": "^1.5.0",
+    "@xyflow/react": "^13.0.3",
+    "date-fns": "^4.4.0",
+    "dexie": "^4.4.7",
+    "mp4-muxer": "^5.2.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "simple-icons": "^13.21.0",
+    "zustand": "^5.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "oxlint": "^1.94.0",
+    "typescript": "~7.0.2",
+    "vite": "^8.4.0",
+    "vite-plugin-singlefile": "^2.3.4"
+  }
+}
