@@ -310,9 +310,7 @@ export const useStore = create<State>((set, get) => {
           id: uid(),
           type: 'campaign',
           width: 190,
-          position: tid === 'persona-matrix'
-            ? { x: pos.x + (i % 3) * 310, y: pos.y + Math.floor(i / 3) * 280 }
-            : { x: pos.x + i * 250, y: pos.y },
+          position: { x: pos.x + i * (tid === 'positioning' ? 330 : 250), y: pos.y },
           data: {
             kind: st.type,
             label: st.label,
@@ -324,7 +322,7 @@ export const useStore = create<State>((set, get) => {
             template: t.name,
           },
         }));
-        const es = tid === 'persona-matrix' ? [] : ns.slice(1).map((n, i) => ({
+        const es = ns.slice(1).map((n, i) => ({
           id: uid(),
           source: ns[i].id,
           sourceHandle: 'r',
